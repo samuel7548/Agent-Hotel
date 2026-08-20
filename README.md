@@ -77,4 +77,5 @@ completion = client.chat.completions.create(
 print(completion.to_json())
 
 
-Este projeto está licenciado sob a **Licença MIT** - consulte o arquivo
+Este projeto está licenciado sob a **Licença MIT** - consulte o arquivo [MIT License.docx](https://github.com/user-attachments/files/31244427/MIT.License.docx)
+
