@@ -19,9 +19,6 @@ client = AzureOpenAI(
     api_version="2025-01-01-preview",
 )
 
-# IMAGE_PATH = "YOUR_IMAGE_PATH"
-# encoded_image = base64.b64encode(open(IMAGE_PATH, 'rb').read()).decode('ascii')
-
 # Prepare the chat prompt
 chat_prompt = [
     {
